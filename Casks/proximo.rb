@@ -22,25 +22,25 @@ cask "proximo" do
     end
   end
 
-  version "0.18.1"
+  version "0.18.2"
 
   on_macos do
     on_arm do
-      sha256 "75451660b6da4804096320c2b810d05eb8d0c04fb7269139cee0e2c47edc7041"
+      sha256 "3f9808b6c78cc99df071e75ca9dadb241cdb78fe50eb951edc1e8214c678bb15"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "97479370fc7ee13f6eeeb1ca0d3a47789c11a504297e90496a89cf3842add9be"
+      sha256 "bff27793e6b4a6332727e2346a2326bab70aba1b79d87e22b1c5d73d0533a816"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f7b7c7469688350b3160dd43b0e568812a91a9bad80d5ea06a77b17bf2266817"
+      sha256 "94815f591d51bba8a8507cf642557d46df8436bc71cc34faac227d9377247f8e"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f302454fa7b75b100d0381b04837ad2c72dde410780a1c22301723cd176ad612"
+      sha256 "9675fca649c76946919661c22c40c54b183ad5a3ff49303e4a06e74709add4a0"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_linux_amd64.tar.gz"
     end
   end
