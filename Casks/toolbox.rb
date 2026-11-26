@@ -6,25 +6,25 @@ cask "toolbox" do
     end
   end
 
-  version "1.13.2"
+  version "1.13.3"
 
   on_macos do
     on_arm do
-      sha256 "8ccb52e4e38c3da8b23b31d4c55623cc2f24b3b83bc92048edda54af57b040ce"
+      sha256 "0b4cc63b70f8b764e897e36bb9483d16d5d66ff4445b173a7d509f18f01c1816"
       url "https://github.com/filippolmt/toolbox/releases/download/v#{version}/toolbox_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "31620d76bc357098a7cbf9fa991e6d791c703cd7ade908815a4b3fdf768f1842"
+      sha256 "f65c710e5f2e2382ded85a32048d9b26baf15b44d6e6f3191929a0baed71489c"
       url "https://github.com/filippolmt/toolbox/releases/download/v#{version}/toolbox_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9491d07808ac77164c1999a7657dc582638edcec0b505c25956369264dcafcd0"
+      sha256 "7373b667cdbfdf1aac6db144eb250b41f2cdbfafc9268b582fbe029629e7c550"
       url "https://github.com/filippolmt/toolbox/releases/download/v#{version}/toolbox_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "25868a0b78f482f073ec6b37300a88fc98653ea62c4ae1dccf6dbd03f2ef33eb"
+      sha256 "8da1bb1ada3441885060b76309606ed4717dd3797db46548023c4564ff3298ca"
       url "https://github.com/filippolmt/toolbox/releases/download/v#{version}/toolbox_#{version}_linux_amd64.tar.gz"
     end
   end
