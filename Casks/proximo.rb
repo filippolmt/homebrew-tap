@@ -22,25 +22,25 @@ cask "proximo" do
     end
   end
 
-  version "0.18.2"
+  version "0.19.0"
 
   on_macos do
     on_arm do
-      sha256 "3f9808b6c78cc99df071e75ca9dadb241cdb78fe50eb951edc1e8214c678bb15"
+      sha256 "d423c97eb0df3910e7ba398810d977347dbf2c7d694ede0c9e07e35ac629c8b5"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bff27793e6b4a6332727e2346a2326bab70aba1b79d87e22b1c5d73d0533a816"
+      sha256 "4fbd562854ff27564441955635a25a472d73165f0ed3eb3871378f4f951263b8"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "94815f591d51bba8a8507cf642557d46df8436bc71cc34faac227d9377247f8e"
+      sha256 "c7901683eee2ab04dc4fc7e96c13045a33fd5afd6522432aa4c3ec2324afb060"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9675fca649c76946919661c22c40c54b183ad5a3ff49303e4a06e74709add4a0"
+      sha256 "30a1242fbf2a6220943ee13746e35cd897b8893d7b175210eb3d2b9fb7920ce7"
       url "https://github.com/filippolmt/proximo/releases/download/v#{version}/proximo_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -59,7 +59,7 @@ cask "proximo" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Run `proximo update` after upgrading: it converges the running stack to
     this CLI version and refreshes the agent Skill. It never needs sudo, and
     `proximo up` converges the stack too if you would rather just restart.
